@@ -53,8 +53,8 @@ function ContactPage() {
         What are we building next?
       </Title>
       <Text>
-        Wether you need automation, an api, frontend development, or you just have an idea. I would
-        like to get to know you and collaborate.
+        Whether you need automation, an API, frontend development, or you just have an idea, I would
+        like to hear about it.
       </Text>
       <Group my="md">
         <AppBookCallButton />

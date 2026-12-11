@@ -4,11 +4,9 @@ import React, { useEffect, useState } from 'react';
 
 const titles = [
   'Full-stack developer',
-  'Creator',
-  'Automation enthusiast',
-  'React developer',
-  'Javascript developer',
-  'Photography lover',
+  'Next.js developer',
+  'Automation builder',
+  'TypeScript developer',
 ];
 
 function AppHeader() {

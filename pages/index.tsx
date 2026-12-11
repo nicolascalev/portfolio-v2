@@ -24,8 +24,7 @@ export default function HomePage() {
       <AppHeader />
       <Box my="3rem">
         <Title my="xl" fw={500}>
-          Bringing ideas to life, working on projects that will take me where I want to be, while
-          learning about new tools and tech
+          I build full-stack web apps and automations with Next.js, React and Node.js
         </Title>
         <AppAvailability mb="xl" />
         <Group mb="xl">

@@ -15,9 +15,22 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    label: 'Teamlypro',
+    headline: 'Scheduling built for teams and small businesses.',
+    summary:
+      'An alternative to Calendly and Cal.com focused on teams and small businesses, built with Next.js and deployed on Vercel. It also works as a funnel for my automation services.',
+    tags: ['React', 'Next js', 'Scheduling', 'SaaS', 'Automation', 'Vercel'],
+    timeframe: 'In progress',
+    year: 2025,
+    type: 'experience',
+    articlePath: '/work/teamlypro',
+    featured: true,
+  },
+  {
     label: 'HireSkills',
     headline: 'Helping developers with less traditional experience get hired.',
-    summary: 'I built HireSkills with Next js, Mantine UI, Chat GPT, Prisma and deployed the frontend on Vercel. And the database on Digital Ocean.',
+    summary:
+      'I built HireSkills with Next.js, Mantine UI, the ChatGPT API and Prisma, with the frontend on Vercel and the database on DigitalOcean.',
     tags: ['React', 'Next js', 'Javascript', 'Clerk', 'Prisma', 'SQL', 'Digital Ocean'],
     timeframe: '1 month',
     year: 2024,
@@ -31,9 +44,9 @@ export const posts: Post[] = [
   {
     label: 'Inkker',
     headline:
-      'PeersPace for the tattoo industry. It allows artists to work from multiple places and helps tattoo shops bring new talent.',
+      'Peerspace for the tattoo industry. It lets artists work from multiple places and helps tattoo shops bring in new talent.',
     summary:
-      'Inkker was built with Strapi, Next js, Auth0 and deployed on Digital Ocean for the first version, but I am building v2 with different technologies with the goal of reducing the cost of my servers using some free tiers.',
+      'The first version of Inkker was built with Strapi, Next.js and Auth0 and deployed on DigitalOcean. Version 2 moves to Next.js, Prisma and Vercel to cut hosting costs.',
     articlePath: '/work/inkker',
     featured: true,
     tags: [
@@ -58,7 +71,7 @@ export const posts: Post[] = [
     label: 'Devtalk AI',
     headline: 'Using AI to bridge the gap between non-technical individuals and developers',
     summary:
-      'I used the Open AI api, Stripe, Next js, Prisma and Auth0 to create a subscription app with a per-seat model.',
+      'I used the OpenAI API, Stripe, Next.js, Prisma and Auth0 to build a subscription app with a per-seat model.',
     articlePath: '/work/devtalk-ai',
     featured: true,
     tags: ['AI', 'Open AI', 'Stripe', 'Next js', 'Prisma', 'Node'],
@@ -73,7 +86,7 @@ export const posts: Post[] = [
     headline:
       'Automation tools for tattoo businesses. Save time and offer an improved and personalized customer experience.',
     summary:
-      'I used Next js, Brevo, Vercel and Zapier to offer automation as a service completely for free.',
+      'I used Next.js, Brevo, Vercel and Zapier to offer automation as a service at no cost.',
     articlePath: '/work/09-tattoo-automations',
     featured: true,
     tags: ['React', 'Next js', 'Javascript', 'Auth0', 'Automation', 'Zapier'],

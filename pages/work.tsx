@@ -13,7 +13,7 @@ function WorkPage() {
     <>
       <AppBackButton />
       <Title my="3rem" fw={500}>
-        One day it looked like risk, now it looks like opportunity
+        Projects
       </Title>
       <SegmentedControl
         mb="md"

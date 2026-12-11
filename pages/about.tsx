@@ -30,12 +30,12 @@ const courses = [
     date: 'Oct 2020',
   },
   {
-    label: 'Node js course',
+    label: 'Node.js course',
     issuedBy: 'Platzi',
     date: 'Oct 2020',
   },
   {
-    label: 'Full-stack  JavaScript development with Sails js course',
+    label: 'Full-stack JavaScript development with Sails js course',
     issuedBy: 'Platzi',
     date: 'Jul 2020',
   },
@@ -48,38 +48,32 @@ function AboutPage() {
     <>
       <AppBackButton />
       <Title my="3rem" fw={500}>
-        Be directionally correct rather than absolutely correct
+        Full-stack developer based in San José, Costa Rica
       </Title>
       <Text size="xl" fw={500}>
         About me
       </Text>
       <Text mt="sm" lineClamp={showAbout ? undefined : 6}>
-        My developer journey started in a Technical Highschool in Costa Rica, where I took 3 years
-        of computer science starting on 2017. I learned about the basics of programming. We started
-        with LAMP stack. On the second year we learned Node js and the basics of Git and GitHub. On
-        my senior year I coded my graduation project with .NET Core (C#) which was a full-stack app
-        following the MVC pattern. <br />
+        I started coding in 2017 at a technical high school in Costa Rica, where I spent three years
+        studying computer science. We started with the LAMP stack, then moved on to Node.js, Git and
+        GitHub, and for my graduation project I built a full-stack MVC app with .NET Core (C#).
         <br />
-        In my first job, I worked with a small team that created in-house automation tools for the
-        entire organization that lived on the web under a VPN. I developed frontend, APIs and more.
         <br />
-        <br />I used those skills I learned, in my next job, where I would do my day to day job and
-        also automate some of the repetitive tasks I did daily. That led me to contribute to our
-        team in a way that others could use the tools I developed. <br />
+        At my first job, at Telefónica, I was part of a small team that built in-house automation
+        tools for the whole organization, running on the web behind a VPN. I worked on the frontend,
+        the APIs and everything in between.
         <br />
-        On 2022 I got authorized to migrate and work in the US, so I quit my last job at Kyndryl,
-        and I have been looking for new opportunities ever since. <br />
         <br />
-        To stay updated, and pursue my dreams. I haven&apos;t stopped coding, learning, designing
-        and launching new products with the hope of growing my portfolio and landing my first tech
-        job in the US. <br />
-        <br />I want my next job to take me closer to my professional goals. For me that looks like
-        learning more about entrepreneurship, growing a user base, building user experiences that
-        convert, and making decisions that build an amazing product. <br />
-        <br />I have my favorite set of tools but I have proven to learn fast and adapt and I like
-        that challenge. <br />
-        <br /> Even if I was rich and had all the options in the world, I am sure I would still be
-        coding and building good stuff.
+        At Accenture and Kyndryl I kept doing the same thing on top of my regular work: automating
+        repetitive tasks and turning those scripts into tools the rest of the team could use.
+        <br />
+        <br />
+        Between jobs I launched several SaaS products of my own, which taught me a lot about product
+        decisions, keeping costs low and shipping fast. Today I work at Wondersauce, building
+        full-stack Next.js and WordPress projects for marketing campaigns.
+        <br />
+        <br />I have my favorite set of tools, but I learn new ones quickly and I enjoy that part of
+        the job.
       </Text>
       <Anchor onClick={() => setShowAbout((sa) => !sa)} mb="sm" size="sm">
         {showAbout ? 'Less' : 'More'}
@@ -94,14 +88,14 @@ function AboutPage() {
         Experience
       </Text>
       <Text mb="sm" c="dimmed">
-        Even though my experience is important, I consider my projects to be equally meaningful to
-        my career. Please check my work page.
+        My personal projects matter to my career as much as my work experience, so please check my
+        work page as well.
       </Text>
       <Divider />
       <Box py="lg">
         <SimpleGrid cols={1} breakpoints={[{ minWidth: 'sm', cols: 2 }]}>
           <div>
-            <Text>April 2024 - Present</Text>
+            <Text>Mar 2024 - Present</Text>
             <Text fw={500} size="lg">
               Wondersauce
             </Text>
@@ -109,13 +103,15 @@ function AboutPage() {
           </div>
           <div>
             <Text c="dimmed">
-              Next js, Javascript, WordPress, Node, React, PHP.
+              Next.js, TypeScript, React, Node.js, WordPress, PHP.
               <br />
-              I built and contributed to projects for marketing activations.
+              Build full-stack Next.js apps for marketing campaigns and live events, including
+              databases, authentication and interactive experiences.
               <br />
-              Full-stack websites would be displayed during marketing events to collect customer
-              information.
-              <br />I added features and maintained WordPress websites.
+              Build and maintain WordPress websites, from content management to custom plugins.
+              <br />
+              Lead backend-focused projects and work with both manual and automated (CI/CD)
+              deployment pipelines.
             </Text>
           </div>
         </SimpleGrid>
@@ -124,17 +120,18 @@ function AboutPage() {
       <Box py="lg">
         <SimpleGrid cols={1} breakpoints={[{ minWidth: 'sm', cols: 2 }]}>
           <div>
-            <Text>Jan 2023 - April 2024</Text>
+            <Text>Jan 2023 - Mar 2024</Text>
             <Text fw={500} size="lg">
-              Applied to YC
+              Independent projects
             </Text>
-            <Text>Entrepreneur</Text>
+            <Text>Founder and developer</Text>
           </div>
           <div>
             <Text c="dimmed">
-              I launched 3 SaaS in the past year. <br /> I automated, integrated, and coded a lot of
-              features by myself. I chose to keep coding while finding a job is complicated. The one
-              common technology my projects have in common is Next js.
+              Launched three SaaS products on my own, handling the development, integrations and
+              automation end to end.
+              <br />
+              Next.js, Prisma, Auth0, Stripe, OpenAI API, Vercel.
             </Text>
           </div>
         </SimpleGrid>
@@ -147,17 +144,15 @@ function AboutPage() {
             <Text fw={500} size="lg">
               Kyndryl
             </Text>
-            <Text>Frontend developer</Text>
+            <Text>Frontend Developer</Text>
           </div>
           <div>
             <Text c="dimmed">
-              Worked on a cloud related project.
+              Built and maintained UI components for a cloud project, with unit tests.
               <br />
-              Consume apis and manage data with state manager.
+              Integrated APIs with the application&apos;s state management.
               <br />
-              Fix css and javascript bugs.
-              <br />
-              Worked on different components for new and existing features.
+              Released new features behind feature flags and fixed CSS and JavaScript bugs.
             </Text>
           </div>
         </SimpleGrid>
@@ -170,15 +165,13 @@ function AboutPage() {
             <Text fw={500} size="lg">
               Accenture
             </Text>
-            <Text>Web developer associate</Text>
+            <Text>Web Developer Associate</Text>
           </div>
           <div>
             <Text c="dimmed">
-              Creation of an automation toolset to optimize production time.
+              Built a Vue.js automation toolset that cut repetitive work for the team.
               <br />
-              AEM - Web development and maintenance of web applications.
-              <br />
-              Implemented new practices to improve performance and efficiency
+              Developed and maintained pages in Adobe Experience Manager (AEM).
             </Text>
           </div>
         </SimpleGrid>
@@ -191,16 +184,15 @@ function AboutPage() {
             <Text fw={500} size="lg">
               Telefónica
             </Text>
-            <Text>Systems assistant</Text>
+            <Text>Systems Assistant</Text>
           </div>
           <div>
             <Text c="dimmed">
-              Full-stack web development with Sails js.
+              Built in-house automation tools with Sails.js, Node.js REST APIs and Vue.js.
               <br />
-              Rest APIs development with Node.
+              Built an internal marketplace for employees during the pandemic.
               <br />
-              Open source integration of a Gitea instance.
-              <br />I used Vue js in multiple applications.
+              Introduced a self-hosted Gitea instance to replace FTP deployments.
             </Text>
           </div>
         </SimpleGrid>
@@ -210,7 +202,7 @@ function AboutPage() {
         Courses
       </Text>
       <Text mb="sm" c="dimmed">
-        All my courses are posted on LinkedIn and can be verified there.
+        My full list of courses is on LinkedIn, where they can be verified.
       </Text>
       <Divider />
       {courses.map((course, i) => (

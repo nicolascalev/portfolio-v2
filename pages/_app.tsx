@@ -11,10 +11,9 @@ import AppHeaderLinks from 'components/AppHeaderLinks';
 export default function App(props: AppProps) {
   const { Component, pageProps } = props;
 
-  const title =
-    'Nicolas Guillen Full stack web developer | Javascript, Next js, Node js, React | Software developer @nicolascalev';
+  const title = 'Nicolas Guillen | Full-stack web developer | TypeScript, Next.js, Node.js, React';
   const description =
-    'I have been coding since 2017, I have worked for 3 different companies and launched my own projects. I am available for new opportunities.';
+    'Full-stack developer based in San José, Costa Rica. Coding since 2017, working professionally since 2019, and building my own products along the way.';
   const url = 'https://nicolascalev.com';
   const image = `${url}/thumbnail.png`;
 
