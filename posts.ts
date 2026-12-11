@@ -16,15 +16,29 @@ export type Post = {
 export const posts: Post[] = [
   {
     label: 'Teamlypro',
-    headline: 'Scheduling built for teams and small businesses.',
+    headline:
+      'Free online booking for teams, salons and studios. One link for the whole team, with no per-seat pricing.',
     summary:
-      'An alternative to Calendly and Cal.com focused on teams and small businesses, built with Next.js and deployed on Vercel. It also works as a funnel for my automation services.',
-    tags: ['React', 'Next js', 'Scheduling', 'SaaS', 'Automation', 'Vercel'],
-    timeframe: 'In progress',
+      'A booking platform where clients pick the service, the team member and an open time from a single link. I designed and built it end to end with Next.js, Mantine, Prisma and Brevo, and it is free for teams of any size.',
+    tags: [
+      'React',
+      'Next js',
+      'TypeScript',
+      'Mantine UI',
+      'Prisma',
+      'SQLite',
+      'Brevo',
+      'Payload CMS',
+      'Vercel',
+    ],
+    timeframe: '6 months',
     year: 2025,
+    logo: '/teamlypro-logo.svg',
+    projectUrl: 'https://teamlypro.com',
     type: 'experience',
     articlePath: '/work/teamlypro',
     featured: true,
+    thumbnail: '/teamlypro-thumbnail.png',
   },
   {
     label: 'HireSkills',

@@ -4,12 +4,38 @@ import AppWorkHeader from 'components/AppWorkHeader';
 
 ## Challenge
 
-Popular scheduling tools like Calendly and Cal.com are designed mostly around individuals. Teams and small businesses need scheduling that fits the way they work together.
+Most booking tools charge for every team member, take a cut of each new client, or limit the free plan to one user or a handful of bookings a month. For salons, barbershops, tattoo studios and other businesses where clients book time with a specific person, the cost grows with every hire.
+
+Small teams end up paying for a tool per person, or managing appointments through DMs and phone calls.
 
 ## Solution
 
-Teamlypro is a scheduling app built for teams and small businesses. It also works as an entry point for businesses that want help automating other parts of their operations.
+Teamlypro gives the whole team one public booking page, like teamlypro.com/your-studio, that can go in an Instagram bio, a Google profile or a website. Clients choose a service, a team member and an open time in a few taps.
 
-## Status
+Every feature is free for teams of any size: no per-seat pricing, no commission and no credit card. The business model is an optional done-for-you service, where I set up the team, services and hours, or add booking to the client's existing website. That service also connects to the automation work I offer.
 
-Teamlypro is in active development, built with Next.js and deployed on Vercel.
+## Key features
+
+- Public booking page per team, showing only times that are actually free.
+- Availability re-checked at the moment of booking, so two clients can never take the same slot.
+- Team calendar for owners and admins, and a personal calendar for each team member.
+- Email invites with admin and member roles.
+- Business hours, per-person working hours, and time off or block-offs.
+- Services with their own duration, buffer time, price and currency, assigned to the members who perform them.
+- Minimum booking notice in minutes, hours or days.
+- Email confirmations to the client, the team member and admins, plus self-service cancellation next to the team's cancellation policy.
+- Several teams under one account, with a one-click switch between them.
+
+## How it's built
+
+- Next.js App Router with React and Mantine UI, with server actions and API routes for the booking logic.
+- Prisma with SQLite for the data model: teams, members, roles, services, availability, block-offs and appointments.
+- Custom authentication with hashed passwords, JWT sessions and email-based password reset.
+- Image uploads to DigitalOcean Spaces, compressed in the browser before upload.
+- Transactional and marketing emails sent through Brevo.
+- A blog and comparison pages for SEO, with content managed in Payload CMS, plus a sitemap that includes every public team page.
+- A scheduled job that marks past appointments as completed.
+
+## Results
+
+I built Teamlypro on my own over about six months, from the data model and booking engine to the landing page, the emails and the content. It is deployed on Vercel at teamlypro.com.
